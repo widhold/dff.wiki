@@ -2,14 +2,14 @@ Install:
 
 Pull the code, and install the needed libraries:
 
-*numpy
-*cv2 => install opencv-python
-*skimage => install scikit-image
-*timeit
-*multiprocessing
-*time
-*os
-*random
+* numpy
+* cv2 => install opencv-python
+* skimage => install scikit-image
+* timeit
+* multiprocessing
+* time
+* os
+* random
 
 Than set the filepaths for the start picture:
 
