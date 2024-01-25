@@ -1,5 +1,3 @@
-Install:
-
 Pull the code, and install the needed libraries:
 
 * numpy
